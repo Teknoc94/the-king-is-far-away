@@ -1,0 +1,1 @@
+var e=e=>`./m/${e}`;export{e as t};
